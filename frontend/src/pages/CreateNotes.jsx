@@ -29,21 +29,23 @@ function CreateNotes() {
 
     }
     return (
-        <form onSubmit={handelOnSubmit} >
-             <div>
+        <div className='bg-zinc-900 flex justify-center items-center min-h-screen '>
+        <form className=''onSubmit={handelOnSubmit} >
+             <div className='flex felx-col flex-wrap gap-2'>
             <input type="text" name='title' placeholder='Enter Title '
              className='text-amber-50 border-amber-50'
              value={CreateNotes.title}
              onChange={handelOnChange}
             />
             <textarea name="description" placeholder='Enter Description'
-            className='text-gray-400 border-amber-50'
+            className='text-amber-50 border-amber-50'
             value={CreateNotes.description}
             onChange={handelOnChange}
             />
             <button className='bg-red-600 rounded'>Create Notes</button>
         </div>
         </form>
+        </div>
        
     )
 }
